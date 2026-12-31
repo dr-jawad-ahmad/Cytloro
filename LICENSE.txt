@@ -1,0 +1,20 @@
+Cytloro
+Copyright (c) 2026 Jawad Ahmad. All rights reserved.
+
+You may download, install and use Cytloro free of charge, for private,
+study and work use, on as many computers as you like. You may share the
+original, unchanged download with other people for free, or link to it.
+
+Without written permission from the copyright holder you may not sell
+Cytloro, or publish changed versions of it.
+
+Cytloro includes software and citation styles made by other people. Those
+parts keep their own licences, listed in THIRD_PARTY.md. Nothing above
+limits the rights those licences give you.
+
+Version 0.4.0 was released under the GNU AGPL 3.0. Copies of version 0.4.0
+keep that licence.
+
+CYTLORO IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE EXTENT THE LAW ALLOWS, THE COPYRIGHT HOLDER IS NOT LIABLE
+FOR ANY DAMAGE OR LOSS OF DATA ARISING FROM ITS USE.
